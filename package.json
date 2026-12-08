@@ -1,0 +1,16 @@
+{
+  "name": "voz-local",
+  "version": "0.5.1",
+  "description": "Free offline text-to-speech CLI for Spanish, English and 5 more languages (sherpa-onnx + Piper).",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "voz-local": "bin/voz-local.js" },
+  "files": ["src", "bin", "SKILL.md"],
+  "dependencies": { "sherpa-onnx-node": "1.13.8" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["tts", "text-to-speech", "offline", "spanish", "subtitles", "sherpa-onnx", "piper", "agent-skill"],
+  "author": "CONECTAMANNY",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/CONECTAMANNY/voz-local.git" }
+}
